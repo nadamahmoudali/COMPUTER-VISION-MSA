@@ -1,0 +1,10 @@
+numpy
+opencv-contrib-python>=4.8
+matplotlib
+pandas
+scipy
+scikit-image
+pytesseract      # notebook 06 (also: apt-get install tesseract-ocr)
+torch            # notebook 09
+arabic-reshaper  # notebook 09
+python-bidi      # notebook 09
